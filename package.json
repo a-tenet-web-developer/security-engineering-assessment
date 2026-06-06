@@ -1,0 +1,18 @@
+{
+    "name": "se-assessment",
+    "version": "1.0.0",
+    "main": "src/index.js",
+    "scripts": {
+        "discover": "node src/layers/discover.js",
+        "stats": "node src/layers/stats.js",
+        "layer1": "node src/layers/layer1.js",
+        "layer2": "node src/layers/layer2.js",
+        "layer3": "node src/layers/layer3.js",
+        "layer4": "node src/layers/layer4.js"
+    },
+    "dependencies": {
+        "axios": "^1.17.0",
+        "dotenv": "^16.6.1",
+        "node-forge": "^1.4.0"
+    }
+}
